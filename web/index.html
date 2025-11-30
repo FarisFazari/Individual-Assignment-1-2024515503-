@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Personal Profile - Submit</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="resources/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Personal Profile</h1>
+      <p>Fill the form and click <strong>Submit</strong>.</p>
+    </header>
+
+    <form action="ProfileServlet" method="post">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" required maxlength="100" />
+
+      <label for="studentId">Student ID</label>
+      <input id="studentId" name="studentId" type="text" required maxlength="20" />
+
+      <label for="program">Program</label>
+      <input id="program" name="program" type="text" required maxlength="80" />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="hobbies">Hobbies (comma-separated)</label>
+      <input id="hobbies" name="hobbies" type="text" placeholder="e.g., reading, coding, football" />
+
+      <label for="intro">Short Self-Introduction</label>
+      <textarea id="intro" name="intro" rows="5" maxlength="600" placeholder="Tell us about yourself..."></textarea>
+
+      <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset" class="secondary">Reset</button>
+      </div>
+    </form>
+
+    <footer>
+      <small>Created for CSC / Web assignment</small>
+    </footer>
+  </div>
+</body>
+</html>
+
